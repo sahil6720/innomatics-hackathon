@@ -1,6 +1,6 @@
 # Food Delivery Data Analysis
 
-**Innomatics_Hackathon**
+**Innomatics__Hackathon**
 
 ## Objective
 Combine order, user and restaurant data from three different formats into one dataset, then analyse revenue and ordering patterns.
