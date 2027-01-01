@@ -46,7 +46,7 @@ Both orders and restaurants have a `restaurant_name` column, so pandas renames t
 - `restaurant_name_x`: name from `orders.csv`
 - `restaurant_name_y`: name from `restaurants.sql`
 
-## Analysis and Results
+## Analysis-and-Results
 
 ### 6. Gold member revenue by city
 Keep Gold orders, group by city and sum the order amounts.
